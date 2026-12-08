@@ -35,6 +35,26 @@ Where Book IX and the formally verified artifacts disagree, the formal artifact 
 
 Open an issue or PR. A public comment window opens every 12 months — or within 30 days of any material safety/governance incident. Per **Book VIII, Chapter 9**, the Accord is currently **founder-stewarded**: the steward maintains and renews the text unilaterally, with that arrangement declared openly and kept honest by the public change record and the expiry freshness mark. Stewardship attaches to the work, not the person — anyone willing may pick the document up and carry it forward. Single-steward simplicity ends when a real need arises (multiple independent production deployments, a seated WA Board, or contention the steward cannot fairly adjudicate alone).
 
-## License
+## License and ethical use
 
-AGPL-3.0, like the rest of the CIRIS federation. See [LICENSE](LICENSE).
+CIRISAccord is licensed under the **GNU AGPL-3.0** (see `LICENSE`). This project is intended
+for **ethical use cases only**, as understood by the
+[CIRIS Constitution](https://github.com/CIRISAI/CIRISConstitution). We state precisely how
+that intention binds, because pretending a copyright license can carry it would be false:
+
+- **The code license is pure AGPL-3.0, with no added restrictions.** The AGPL grants its
+  freedoms without discrimination by field of use, and its terms (§7, §10) do not permit
+  bolting an ethics clause onto it; a license modified to do so would no longer be the AGPL
+  and would be incompatible with the ecosystem this project belongs to. The AGPL's network
+  copyleft is itself the structural safeguard we rely on most: anyone operating a modified
+  CIRISAccord as a service must offer its source to that service's users.
+- **The name is where the ethics gate is enforceable.** "CIRISAccord" and the CIRIS marks
+  (CIRIS is a trademark of CIRIS L3C) may be used only by deployments consistent with the
+  CIRIS Constitution. Forks are welcome under the AGPL; calling an unethical deployment by
+  this project's name is not.
+- **The community is governed by the Constitution.** Contribution, maintainer support,
+  partnership, and any commercial licensing beyond the AGPL are extended only to
+  Constitution-aligned uses, at the maintainers' discretion.
+
+If your use case needs a grant the AGPL does not give, the ethical-use review IS the
+licensing conversation: contact the maintainers.
